@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+langchain
+langgraph
+chromadb
+sentence-transformers
+pymupdf
+pypdf
+ollama
+python-dotenv
+pandas
+numpy
